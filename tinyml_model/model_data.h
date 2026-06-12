@@ -1,0 +1,10 @@
+#ifndef MODEL_DATA_H
+#define MODEL_DATA_H
+
+#define FEATURE_COUNT 3
+
+#define DEFORMATION_INDEX 0
+#define PEAKTIME_INDEX 1
+#define VELOCITY_INDEX 2
+
+#endif
